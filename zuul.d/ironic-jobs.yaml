@@ -56,6 +56,7 @@
     description: Base job for devstack/tempest based ironic jobs.
     parent: devstack-tempest
     nodeset: openstack-single-node-noble
+    pre-run: playbooks/ci-workarounds/install-deps.yaml
     post-run: playbooks/ci-workarounds/get_extra_logging.yaml
     timeout: 10800
     required-projects:

@@ -1,0 +1,8 @@
+- hosts: all
+  name: Pre-install dependencies
+  tasks:
+    # NOTE(jed-preist): genisoimage isn't installed on our Zuul nodes by
+    # default.
+    - package:
+        name: genisoimage
+      become: True
