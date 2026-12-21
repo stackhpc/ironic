@@ -85,6 +85,7 @@
       tempest_test_timeout: 2600
       tempest_test_regex: ironic_tempest_plugin.tests.scenario
       tempest_concurrency: 1
+      zuul_site_mirror_fqdn: mirror.bhs1.ovh.opendev.org
       devstack_localrc:
         DEFAULT_INSTANCE_TYPE: baremetal
         FORCE_CONFIG_DRIVE: True
